@@ -72,19 +72,19 @@ include CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/codegen:
 .PHONY : CMakeFiles/leg.dir/codegen
 
-CMakeFiles/leg.dir/main.c.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/main.c.o: /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.c
-CMakeFiles/leg.dir/main.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/leg.dir/main.c.o"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/main.c.o -MF CMakeFiles/leg.dir/main.c.o.d -o CMakeFiles/leg.dir/main.c.o -c /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.c
+CMakeFiles/leg.dir/main.cpp.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/main.cpp.o: /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.cpp
+CMakeFiles/leg.dir/main.cpp.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/leg.dir/main.cpp.o"
+	/usr/local/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/leg.dir/main.cpp.o -MF CMakeFiles/leg.dir/main.cpp.o.d -o CMakeFiles/leg.dir/main.cpp.o -c /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.cpp
 
-CMakeFiles/leg.dir/main.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/main.c.i"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.c > CMakeFiles/leg.dir/main.c.i
+CMakeFiles/leg.dir/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/leg.dir/main.cpp.i"
+	/usr/local/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.cpp > CMakeFiles/leg.dir/main.cpp.i
 
-CMakeFiles/leg.dir/main.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/main.c.s"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.c -o CMakeFiles/leg.dir/main.c.s
+CMakeFiles/leg.dir/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/leg.dir/main.cpp.s"
+	/usr/local/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/modules/leg/main.cpp -o CMakeFiles/leg.dir/main.cpp.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
@@ -114,19 +114,19 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_gpio/gpio.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.i"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.s"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/common.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/common.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/common.c
@@ -519,18 +519,19 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xosc/xosc.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime/runtime.c
@@ -601,50 +602,24 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.s"
 	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.s
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.s
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.i: cmake_force
@@ -655,63 +630,62 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s"
-	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.i: cmake_force
@@ -722,18 +696,44 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.i
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.s
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.s
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.i
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.s
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.i
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s"
+	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.s
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c
@@ -749,23 +749,10 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: CMakeFiles/leg.dir/flags.make
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i
-
-CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s"
-	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.s
-
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i: cmake_force
@@ -779,7 +766,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
 	/usr/local/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i: cmake_force
@@ -793,7 +780,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i: cmake_force
@@ -807,7 +794,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_printf/printf.c.i: cmake_force
@@ -820,7 +807,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building ASM object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
 	/usr/local/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o   -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/crt0.S.i: cmake_force
@@ -834,7 +821,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i: cmake_force
@@ -848,7 +835,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i: cmake_force
@@ -862,7 +849,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i: cmake_force
@@ -876,7 +863,7 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o: CMakeFiles/leg.dir/flags.make
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o: CMakeFiles/leg.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c
 
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.i: cmake_force
@@ -887,12 +874,54 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.s"
 	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.s
 
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o: CMakeFiles/leg.dir/flags.make
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o: CMakeFiles/leg.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o -MF CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o.d -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o -c /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.i"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c > CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.i
+
+CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.s"
+	/usr/local/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c -o CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.s
+
 # Object files for target leg
 leg_OBJECTS = \
-"CMakeFiles/leg.dir/main.c.o" \
+"CMakeFiles/leg.dir/main.cpp.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/common.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/common/hardware_claim/claim.c.o" \
@@ -921,24 +950,23 @@ leg_OBJECTS = \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_flash/flash.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o" \
@@ -947,15 +975,18 @@ leg_OBJECTS = \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o" \
 "CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o" \
-"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o"
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o" \
+"CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o"
 
 # External object files for target leg
 leg_EXTERNAL_OBJECTS =
 
-leg.elf: CMakeFiles/leg.dir/main.c.o
+leg.elf: CMakeFiles/leg.dir/main.cpp.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/platform.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/platform.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/common/hardware_claim/claim.c.o
@@ -984,24 +1015,23 @@ leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pi
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_divider/divider.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_divider/divider_compiler.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_math.c.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_fma_dcp.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_math.c.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_conv32_vfp.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_common_m33.S.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_float/float_sci_m33_vfp.S.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
-leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
@@ -1011,17 +1041,22 @@ leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pi
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
 leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_i2c/i2c.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
+leg.elf: CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
 leg.elf: CMakeFiles/leg.dir/build.make
-leg.elf: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
-leg.elf: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/rp2040/memmap_default.ld
+leg.elf: pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
+leg.elf: common/libcommon.a
+leg.elf: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_crt0/rp2350/memmap_default.ld
 leg.elf: CMakeFiles/leg.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Linking CXX executable leg.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Linking CXX executable leg.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/leg.dir/link.txt --verbose=$(VERBOSE)
 	/usr/local/bin/arm-none-eabi-objdump -h /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf > leg.dis
 	/usr/local/bin/arm-none-eabi-objdump -d /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf >> leg.dis
+	/usr/local/bin/picotool coprodis --quiet leg.dis leg.dis
 	/usr/local/bin/arm-none-eabi-objcopy -Oihex /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf leg.hex
 	/usr/local/bin/arm-none-eabi-objcopy -Obinary /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf leg.bin
-	/usr/local/bin/picotool uf2 convert --quiet /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf leg.uf2 --family rp2040
+	/usr/local/bin/picotool uf2 convert --quiet /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/leg.elf leg.uf2 --family rp2350-arm-s --abs-block
 
 # Rule to build all files generated by this target.
 CMakeFiles/leg.dir/build: leg.elf

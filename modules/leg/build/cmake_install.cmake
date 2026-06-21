@@ -40,6 +40,7 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/pico-sdk/cmake_install.cmake")
+  include("/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/common/cmake_install.cmake")
 
 endif()
 

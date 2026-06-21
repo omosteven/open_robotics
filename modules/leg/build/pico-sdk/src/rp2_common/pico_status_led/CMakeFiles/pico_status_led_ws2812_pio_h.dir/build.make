@@ -70,7 +70,7 @@ pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pico_status_led_ws2812_pio_h:
 
 pico-sdk/src/rp2_common/pico_status_led/ws2812.pio.h: /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_status_led/ws2812.pio
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating ws2812.pio.h"
-	cd /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/pico-sdk/src/rp2_common/pico_status_led && ../../../../pioasm-install/pioasm/pioasm -o c-sdk -v 0 /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_status_led/ws2812.pio /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/pico-sdk/src/rp2_common/pico_status_led/ws2812.pio.h
+	cd /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/pico-sdk/src/rp2_common/pico_status_led && ../../../../pioasm-install/pioasm/pioasm -o c-sdk -v 1 /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_status_led/ws2812.pio /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/pico-sdk/src/rp2_common/pico_status_led/ws2812.pio.h
 
 pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pico_status_led_ws2812_pio_h.dir/codegen:
 .PHONY : pico-sdk/src/rp2_common/pico_status_led/CMakeFiles/pico_status_led_ws2812_pio_h.dir/codegen

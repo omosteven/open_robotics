@@ -1,9 +1,9 @@
 CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp \
  /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/cstdlib \
- /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v6-m/nofp/bits/c++config.h \
- /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v6-m/nofp/bits/os_defines.h \
- /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v6-m/nofp/bits/cpu_defines.h \
+ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/c++config.h \
+ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/os_defines.h \
+ /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/arm-none-eabi/thumb/v8-m.main+fp/softfp/bits/cpu_defines.h \
  /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/c++/14.2.1/pstl/pstl_config.h \
  /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/stdlib.h \
  /Applications/ArmGNUToolchain/14.2.rel1/arm-none-eabi/arm-none-eabi/include/machine/ieeefp.h \
@@ -36,15 +36,15 @@ CMakeFiles/leg.dir/Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/sr
  /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/generated/pico_base/pico/version.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/common/pico_base_headers/include/pico/config.h \
  /Users/StevenOmole/Documents/OpenRobotics/modules/leg/build/generated/pico_base/pico/config_autogen.h \
- /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/boards/include/boards/pico.h \
+ /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/boards/include/boards/pico2_w.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
- /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/pico_platform/include/pico/platform.h \
+ /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/pico_platform/include/pico/platform.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_compiler/include/pico/platform/compiler.h \
- /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+ /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/hardware_regs/include/hardware/platform_defs.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/common/pico_base_headers/include/pico/types.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_sections/include/pico/platform/sections.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_panic/include/pico/platform/panic.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2_common/pico_platform_common/include/pico/platform/common.h \
- /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
- /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+ /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/hardware_regs/include/hardware/regs/addressmap.h \
+ /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/rp2350/hardware_regs/include/hardware/regs/sio.h \
  /Users/StevenOmole/Documents/OpenRobotics/external/pico-sdk/src/common/pico_base_headers/include/pico/error.h
